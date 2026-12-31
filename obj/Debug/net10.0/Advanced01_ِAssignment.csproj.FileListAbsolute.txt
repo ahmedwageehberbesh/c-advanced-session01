@@ -1,0 +1,16 @@
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\bin\Debug\net10.0\Advanced01_ِAssignment.exe
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\bin\Debug\net10.0\Advanced01_ِAssignment.deps.json
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\bin\Debug\net10.0\Advanced01_ِAssignment.runtimeconfig.json
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\bin\Debug\net10.0\Advanced01_ِAssignment.runtimeconfig.dev.json
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\bin\Debug\net10.0\Advanced01_ِAssignment.dll
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\bin\Debug\net10.0\Advanced01_ِAssignment.pdb
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\obj\Debug\net10.0\Advanced01_ِAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\obj\Debug\net10.0\Advanced01_ِAssignment.AssemblyInfoInputs.cache
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\obj\Debug\net10.0\Advanced01_ِAssignment.AssemblyInfo.cs
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\obj\Debug\net10.0\Advanced01_ِAssignment.csproj.CoreCompileInputs.cache
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\obj\Debug\net10.0\Advanced01_ِAssignment.dll
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\obj\Debug\net10.0\refint\Advanced01_ِAssignment.dll
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\obj\Debug\net10.0\Advanced01_ِAssignment.pdb
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\obj\Debug\net10.0\Advanced01_ِAssignment.genruntimeconfig.cache
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\obj\Debug\net10.0\ref\Advanced01_ِAssignment.dll
+C:\Users\ahmed\Downloads\Advanced01_ِAssignment\Advanced01_ِAssignment\obj\Debug\net10.0\Advanced.72263AFB.Up2Date
